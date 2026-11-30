@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/arsen-vorsuliak">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:darkwexspace0@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/5%2B%20yrs-7C3AED?style=flat-square" />
@@ -90,5 +90,5 @@ Mobile-first (React Native), comfortable across the full stack, serious about te
 ### Contact
 
 - **LinkedIn** · [linkedin.com/in/arsen-vorsuliak](https://www.linkedin.com/in/arsen-vorsuliak)
-- **Email** · your.email@example.com
+- **Email** · darkwexspace0@gmail.com
 - **Location** · Ivano-Frankivsk, Ukraine (UTC+2) — remote-first
